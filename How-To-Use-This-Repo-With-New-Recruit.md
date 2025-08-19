@@ -14,6 +14,7 @@ https://www.newrecruit.eu
 <img width="1021" height="976" alt="image" src="https://github.com/user-attachments/assets/82abb8cf-6a68-4dcc-8f43-ec6307aa5cbc" />
 
 ## 4. Make sure "Latest Release" is selected and place this url into the repository link: https://github.com/Paheej/whfb4th
+(note that if you are tester then you may want to use latest commit instead).
 <img width="573" height="223" alt="image" src="https://github.com/user-attachments/assets/2998ba7e-22a1-486f-a68f-e429d99f1017" />
 
 ## 5. Select the imported game system (Warhammer Fantasy 4th ed)
